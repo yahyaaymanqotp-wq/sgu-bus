@@ -1,0 +1,18 @@
+sgu-bus-organized/
+  package.json / vite.config.ts / vercel.json / index.html / tailwind.config.js / .env.example
+  src/main.tsx
+  src/App.tsx  <- الرابط
+  src/index.css
+  src/lib/supabase.ts
+  src/lib/types.ts
+  src/lib/utils.ts
+  src/lib/qr.ts
+  src/components/Header.tsx
+  src/components/Qr.tsx
+  src/components/Scanner.tsx
+  src/pages/Landing.tsx  <- الواجهة
+  src/pages/OwnerPage.tsx  <- صاحب الشركة
+  src/pages/StudentPage.tsx  <- الطالب
+  src/pages/SupervisorPage.tsx  <- المشرف
+  supabase/schema.sql
+  README.md

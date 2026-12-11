@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{font-family:Cairo,system-ui,sans-serif;background:#f1f5f9;margin:0;}
+/* Fallbacks - نفس شكل الموقع الأصلي بالظبط */
+.sgu-header{background:linear-gradient(to left,#0b2a6b,#6d28d9)!important;color:#fff!important;}
+.sgu-card{background:#fff;border:1px solid #e2e8f0;border-radius:24px;padding:24px;}
+.btn-owner{background:#1e3a8a!important;color:#fff!important;}
+.btn-student{background:#7c3aed!important;color:#fff!important;}
+.btn-supervisor{background:#047857!important;color:#fff!important;}
+.btn-orange{background:linear-gradient(to left,#f97316,#f59e0b)!important;color:#fff!important;}
